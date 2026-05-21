@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Wrike Form Auto-Filler",
+  "version": "1.0",
+  "description": "Pre-fills text inputs on Wrike forms and inbox",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://www.wrike.com/*",
+    "https://*.wrike.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.wrike.com/*",
+        "https://*.wrike.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Wrike Auto-Filler"
+  }
+}

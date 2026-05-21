@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { font-family: Arial, sans-serif; width: 320px; padding: 12px; margin: 0; }
+    h2 { font-size: 15px; margin-bottom: 8px; color: #1a7f5a; }
+    p.hint { font-size: 11px; color: #666; margin-bottom: 12px; }
+    .field-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .field-row input { flex: 1; padding: 5px 8px; border: 1px solid #ccc; border-radius: 4px; font-size: 12px; }
+    .field-row input:first-child { max-width: 110px; font-weight: bold; background: #f5f5f5; }
+    button { padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; }
+    #add-btn { background: #e8f5f0; color: #1a7f5a; margin-bottom: 10px; }
+    #save-btn { background: #1a7f5a; color: white; width: 100%; margin-top: 4px; }
+    #status { font-size: 11px; color: #1a7f5a; margin-top: 6px; text-align: center; }
+    .remove-btn { background: #ffe5e5; color: #c0392b; padding: 4px 8px; }
+  </style>
+</head>
+<body>
+  <h2>Wrike Form Auto-Filler</h2>
+  <p class="hint">
+    Enter the <strong>field key</strong> (label text, e.g. <em>name</em>, <em>email</em>)
+    and the <strong>value</strong> to pre-fill.
+  </p>
+  <div id="fields-container"></div>
+  <button id="add-btn">+ Add field</button>
+  <button id="save-btn">Save & Apply</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
